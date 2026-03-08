@@ -1,0 +1,1 @@
+Git me tera da pravim ovaj bs

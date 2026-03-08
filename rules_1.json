@@ -1,0 +1,28 @@
+[
+  {
+  "id" : 1,
+  "priority": 1,
+  "action" : {
+    "type" : "redirect",
+    "redirect": {
+      "regexSubstitution": "\\1+-ignore\\2"
+    }
+},
+  "condition" : {
+    "regexFilter" : "^(https://www\\.google\\.[a-z.]+/search\\?(?:.*&)?q=[^&]*)(.*)$",
+    "excludedUrlFilter" : "-ignore",
+    "resourceTypes" : ["main_frame"]
+  }
+},
+{
+    "id": 2,
+    "priority": 2,
+    "action": {
+      "type": "allow"
+    },
+    "condition": {
+      "urlFilter": "-ignore",
+      "resourceTypes": ["main_frame"]
+    }
+  }
+]
